@@ -124,6 +124,10 @@ Kotlin, Jetpack Compose, Room, DataStore and the Shizuku API. Runs on Android 8.
 | `app/` | The Android app: screens, monitoring, Shizuku connection, database |
 | `docs/` | [Architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md) and screenshots |
 
+## Author
+
+Made by **Sathwik Guntakala**. [GitHub](https://github.com/sathwikguntakala) · [LinkedIn](https://www.linkedin.com/in/sathwik-guntakala-226213411) · [Portfolio](https://sathwik-guntakala.netlify.app/)
+
 ## Credits
 
 [Shizuku](https://shizuku.rikka.app/) (Apache 2.0), [Saira typeface](https://fonts.google.com/specimen/Saira+Semi+Condensed) (SIL Open Font License 1.1), [Lucide icons](https://lucide.dev/license) (ISC).
